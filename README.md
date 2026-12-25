@@ -87,7 +87,7 @@ I enjoy working across the full development lifecycle from designing interfaces 
 ### Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,django,php,mysql,supabase" alt="Backend and Databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,python,django,php,mysql,supabase,firebase" alt="Backend and Databases" />
 </p>
 
 ### Cloud, DevOps & Tooling
